@@ -1,0 +1,9 @@
+titulo,descripcion,fecha,hora,prioridad,realizada
+Aprender Python,"Dos horas diarias, hasta el 21 de junio",21/06/2026,00:00,Alta,True
+hoy,hoy,06/06/2026,17:20,Alta,True
+prueba,:),06/06/2026,18:43,Alta,True
+prueba dos,:),12/06/2026,17:43,Alta,True
+prueba 3,:),16/06/2026,17:44,Alta,True
+prueba cuatro,:),16/06/2026,17:44,Alta,True
+prueba,vencidas,08/06/2026,10:15,Alta,False
+Test Five,let´s go,15/06/2026,18:47,Alta,False
